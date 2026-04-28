@@ -1,0 +1,21 @@
+# Sensitive config — NEVER commit this
+config/constants.php
+
+# XAMPP/PHP temp files
+uploads/brochures/
+uploads/logos/
+*.log
+*.err
+
+# Composer
+vendor/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Test files — delete before commit
+fix_password.php
+test_auth.php
+user_manager.php
+migrate.php
